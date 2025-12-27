@@ -1,0 +1,38 @@
+# ソフトウェアライセンス
+
+本ソフトウェア「中庸杯 (CHUYO-HAI)」は、以下の条件の下で提供されます。
+
+## 1. 許可される事項
+- 本ソフトウェアの複製、配布、および改変を自由に行うことができます。
+- 改変したものを配布する場合も、本ライセンスを適用してください。
+
+## 2. 禁止事項
+- **商用利用の禁止**: 本ソフトウェア、および本ソフトウェアを改変したものを、直接的または間接的に営利目的（販売、有料サービス内での利用、広告収入を主目的とする公開など）で使用することを禁止します。
+- 商用利用を希望される場合は、作者（リポジトリ所有者）に個別に許諾を得る必要があります。
+
+## 3. 著作権表示
+- 本ソフトウェアを複製または配布する場合、本ライセンスファイルを含めるものとします。
+
+## 4. 免責事項
+- 本ソフトウェアは「現状のまま」提供され、明示または黙示を問わず、いかなる保証もありません。
+- 作者は、本ソフトウェアの使用に起因するいかなる請求、損害、その他の義務についても責任を負いません。
+
+---
+
+# Software License
+
+This software "CHUYO-HAI" is provided under the following terms:
+
+## 1. Permissions
+- You are free to copy, distribute, and modify this software.
+- If you distribute modified versions, you must apply this same license.
+
+## 2. Prohibitions
+- **Prohibition of Commercial Use**: Commercial use of this software, or any modified versions of it, is strictly prohibited. This includes selling the software, using it within paid services, or publishing it primarily for advertising revenue.
+- For commercial inquiries, please contact the author/repository owner for explicit permission.
+
+## 3. Attribution
+- You must include this license file in any copies or distributions of the software.
+
+## 4. Disclaimer
+- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY.
